@@ -17,7 +17,7 @@ Based on the proof of the Riemann Hypothesis jointly published by Levent Alpöge
 
   简体中文版黎曼猜想证明借助Claude，并且参考汇总了1736页的grh.pdf版[Releases](https://github.com/herowu001/riemann-hypothesis-294zh/blob/main/grh1736.pdf)、1061页的TheordinaryRiemannHypothesisargumentinthesuppliedLean.pdf[Releases](https://github.com/herowu001/riemann-hypothesis-294zh/blob/main/TheordinaryRiemannHypothesisargumentinthesuppliedLean.pdf)版以及164页的zeta-paper164.pdf版[Releases](https://github.com/herowu001/riemann-hypothesis-294zh/blob/main/zeta-paper164.pdf)
 
-  ####  黎曼猜想的证明---简体中文版一共有294页，简称294ZH版Download(https://github.com/herowu001/riemann-hypothesis-294zh/blob/main/proof-of-GRH_294ZH.pdf)
+  ####  黎曼猜想的证明---简体中文版一共有294页，简称294ZH版[Download](https://github.com/herowu001/riemann-hypothesis-294zh/blob/main/proof-of-GRH_294ZH.pdf)
 
 **Status.** As of mirroring (2026-11-20), no independent build or review of this code has been published. Treat it as a claimed proof until it has been compiled and checked.
 
