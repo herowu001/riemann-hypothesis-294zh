@@ -15,6 +15,16 @@ Based on the proof of the Riemann Hypothesis jointly published by Levent Alpöge
 
 - Merged archive in this repo's [Releases](https://github.com/CocoSgt/riemann-hypothesis-lean/releases/tag/v2026-11-20)
 
+- Lean 源码下载（本仓库 Release，推荐）：[lean-2026-11-20](https://github.com/herowu001/riemann-hypothesis-294zh/releases/tag/lean-2026-11-20)
+
+  | 文件 | 大小 | 下载 |
+  |---|---|---|
+  | riemann-hypothesis-lean-2026-11-20.zip | 368.7 MB | [Download](https://github.com/herowu001/riemann-hypothesis-294zh/releases/download/lean-2026-11-20/riemann-hypothesis-lean-2026-11-20.zip) |
+  | riemann-hypothesis-lean-2026-11-20.tar.gz | 223.8 MB | [Download](https://github.com/herowu001/riemann-hypothesis-294zh/releases/download/lean-2026-11-20/riemann-hypothesis-lean-2026-11-20.tar.gz) |
+  | lean.tar.gz | 228.2 MB | [Download](https://github.com/herowu001/riemann-hypothesis-294zh/releases/download/lean-2026-11-20/lean.tar.gz) |
+
+  同样的文件也在 [`src/`](https://github.com/herowu001/riemann-hypothesis-294zh/tree/main/src) 目录中（Git LFS 存储，`git clone` 前需安装 git-lfs）。SHA-256 校验值见 Release 说明。
+
   简体中文版黎曼猜想证明借助Claude，并且参考汇总了1736页的grh.pdf版[Releases](https://github.com/herowu001/riemann-hypothesis-294zh/blob/main/grh1736.pdf)、1061页的TheordinaryRiemannHypothesisargumentinthesuppliedLean.pdf[Releases](https://github.com/herowu001/riemann-hypothesis-294zh/blob/main/TheordinaryRiemannHypothesisargumentinthesuppliedLean.pdf)版以及164页的zeta-paper164.pdf版[Releases](https://github.com/herowu001/riemann-hypothesis-294zh/blob/main/zeta-paper164.pdf)
 
   ####  黎曼猜想的证明---简体中文版一共有294页，简称294ZH版[Download](https://github.com/herowu001/riemann-hypothesis-294zh/blob/main/proof-of-GRH_294ZH.pdf)
